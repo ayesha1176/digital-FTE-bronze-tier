@@ -1,0 +1,40 @@
+2026-02-25 01:30:39,525 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-02-25 01:30:39,525 - FilesystemWatcher - INFO - Vault path: C:\bronze-0\AI_Employee_Vault
+2026-02-25 01:30:39,526 - FilesystemWatcher - INFO - Check interval: 5s
+2026-02-25 01:30:39,528 - FilesystemWatcher - INFO - New file detected: TEST_FILE.md
+2026-02-25 01:30:39,531 - FilesystemWatcher - INFO - Created action file: FILE_TEST_FILE.md
+2026-02-25 02:33:07,665 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-02-25 02:33:07,665 - FilesystemWatcher - INFO - Vault path: C:\bronze-0\AI_Employee_Vault
+2026-02-25 02:33:07,666 - FilesystemWatcher - INFO - Check interval: 30s
+2026-02-25 02:33:07,667 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-02-25 02:33:07,667 - FilesystemWatcher - INFO - Press Ctrl+C to stop
+2026-02-25 02:33:07,669 - FilesystemWatcher - INFO - New file detected: file_test.md
+2026-02-25 02:33:07,670 - FilesystemWatcher - INFO - Found 1 new item(s)
+2026-02-25 02:33:07,674 - FilesystemWatcher - INFO - Created action file: FILE_file_test.md
+2026-02-25 02:33:07,714 - FilesystemWatcher - INFO - Created action file: FILE_file_test.md
+2026-02-25 02:34:37,746 - FilesystemWatcher - INFO - Modified file detected: file_test.md
+2026-02-25 02:34:37,747 - FilesystemWatcher - INFO - Found 1 new item(s)
+2026-02-25 02:34:37,749 - FilesystemWatcher - INFO - Created action file: FILE_file_test.md
+2026-02-25 02:34:37,751 - FilesystemWatcher - INFO - Created action file: FILE_file_test.md
+2026-02-25 02:54:38,459 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-02-25 02:54:38,460 - FilesystemWatcher - INFO - Vault path: C:\bronze-0\AI_Employee_Vault
+2026-02-25 02:54:38,465 - FilesystemWatcher - INFO - Check interval: 30s
+2026-02-25 02:54:38,467 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-02-25 02:54:38,467 - FilesystemWatcher - INFO - Press Ctrl+C to stop
+2026-02-25 02:57:38,600 - FilesystemWatcher - INFO - New file detected: test_email.txt
+2026-02-25 02:57:38,610 - FilesystemWatcher - INFO - Found 1 new item(s)
+2026-02-25 02:57:38,615 - FilesystemWatcher - INFO - Created action file: FILE_test_email.md
+2026-02-25 02:57:38,616 - FilesystemWatcher - INFO - Created action file: FILE_test_email.md
+2026-02-25 03:02:04,547 - FilesystemWatcher - INFO - FilesystemWatcher stopped by user
+2026-02-26 23:15:14,293 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-02-26 23:15:14,293 - FilesystemWatcher - INFO - Vault path: C:\bronze-0\AI_Employee_Vault
+2026-02-26 23:15:14,294 - FilesystemWatcher - INFO - Check interval: 5s
+2026-02-26 23:15:14,296 - FilesystemWatcher - INFO - New file detected: test_email.txt
+2026-02-26 23:15:14,298 - FilesystemWatcher - INFO - Created action file: FILE_test_email.md
+2026-02-26 23:42:09,617 - FilesystemWatcher - INFO - FilesystemWatcher initialized
+2026-02-26 23:42:09,618 - FilesystemWatcher - INFO - Vault path: C:\bronze-0\AI_Employee_Vault
+2026-02-26 23:42:09,618 - FilesystemWatcher - INFO - Check interval: 5s
+2026-02-26 23:42:09,624 - FilesystemWatcher - INFO - New file detected: test_email.txt
+2026-02-26 23:42:09,625 - FilesystemWatcher - INFO - New file detected: urgent_client_request.txt
+2026-02-26 23:42:09,628 - FilesystemWatcher - INFO - Created action file: FILE_test_email.md
+2026-02-26 23:42:09,630 - FilesystemWatcher - INFO - Created action file: FILE_urgent_client_request.md

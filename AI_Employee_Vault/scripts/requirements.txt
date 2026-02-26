@@ -1,0 +1,16 @@
+# AI Employee Watcher Scripts - Dependencies
+# Install with: pip install -r requirements.txt
+
+# No external dependencies required for Bronze Tier!
+# The filesystem watcher uses only Python standard library:
+# - pathlib (built-in)
+# - logging (built-in)
+# - time (built-in)
+# - hashlib (built-in)
+# - subprocess (built-in)
+
+# For future tiers, you may need:
+# watchdog>=3.0.0       # For filesystem event-based watching
+# google-api-python-client>=2.0.0  # For Gmail API
+# google-auth-httplib2>=0.1.0      # For Gmail authentication
+# playwright>=1.40.0    # For WhatsApp Web automation
